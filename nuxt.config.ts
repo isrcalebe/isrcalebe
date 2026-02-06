@@ -4,6 +4,10 @@ export default defineNuxtConfig({
   compatibilityDate: "2025-07-15",
   devtools: { enabled: true },
 
+  runtimeConfig: {
+    githubToken: "",
+  },
+
   modules: [
     "@nuxt/eslint",
     "@nuxt/fonts",
@@ -12,6 +16,7 @@ export default defineNuxtConfig({
     "shadcn-nuxt",
     "@nuxtjs/color-mode",
     "@nuxtjs/i18n",
+    "nuxt-gql-pulse",
   ],
   css: ["./app/assets/css/main.css"],
   vite: {
@@ -27,5 +32,12 @@ export default defineNuxtConfig({
       { code: "en", name: "English", file: "en.json" },
       { code: "pt", name: "Portuguese (Brazil)", file: "pt.json" },
     ],
+  },
+  gqlPulse: {
+    clients: {
+      default: {
+        endpoint: "https://api.github.com/graphql",
+      },
+    },
   },
 });
