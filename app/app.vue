@@ -68,7 +68,7 @@ const { data, pending } = await useAsyncGqlPulse<GitHubResponse>({
       </section>
       <section id="wip">
         <BlurReveal :delay="Number(BLUR_REVEAL_DELAY * 3)">
-          <h2 class="text-xl font-bold">Work in progress</h2>
+          <h2 class="text-xl font-bold">WIP</h2>
         </BlurReveal>
         <BlurReveal :delay="Number(BLUR_REVEAL_DELAY * 4)">
           <p
