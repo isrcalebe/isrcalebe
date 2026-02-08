@@ -1,3 +1,6 @@
 {
-  "hello-world": "Hello, world!"
+  "greetings": "Hi, I'm [name]!",
+  "description": "Software Engineer passionate about creating innovative applications and positively impacting people's lives.",
+  "summary": "Backend Developer in training with a focus on **PHP** and **Laravel** and complex system modeling. Undergraduate in **Software Engineering**.\n\nI'm not just a code writer, I'm focused on **solving business problems**. Currently, I'm developing a modular **ERP (Enterprise Resource Planning)**, where I apply advanced concepts in practice such as robust authentication, permission control (ACL), financial reports, and data integrity.\n\nMy previous experience in the administrative field gave me the foundation to understand how companies work \"from the inside\", allowing me to transform bureaucratic requirements into efficient and organized software.\n\nMy goal is to work in teams that value **clean code**, **testing**, and **sustainable architecture**.",
+  "wip": "This page is under development."
 }

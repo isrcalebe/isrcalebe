@@ -1,3 +1,6 @@
 {
-  "hello-world": "Olá, mundo!"
+  "greetings": "E aí? Sou [name]!",
+  "description": "Engenheiro de Software apaixonado por criar aplicativos inovadores e impactar positivamente a vida das pessoas.",
+  "summary": "Desenvolvedor Backend em formação com foco em **PHP** e **Laravel** e modelagem de sistemas complexos. Graduando em **Engenharia de Software**.\n\nNão sou apenas um escritor de código, sou focado na **resolução de problemas de negócio**. Atualmente, estou desenvolvendo um **ERP (Enterprise Resource Planning)** modular, onde aplico na prática conceitos avançados como autenticação robusta, controle de permissões (ACL), relatórios financeiros e integridade de dados.\n\nMinha experiência prévia na área administrativa me deu a base para entender como empresas funcionam \"por dentro\", permitindo que eu transforme requisitos burocráticos em software eficiente e organizado.\n\nMeu objetivo é atuar em times que valorizam **código limpo**, **testes** e **arquitetura sustentável**.",
+  "wip": "Essa página está em desenvolvimento."
 }

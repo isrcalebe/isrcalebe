@@ -12,7 +12,7 @@ import { FlickeringGrid } from "~/components/ui/flickering-grid";
         color="#60A5FA"
       />
     </div>
-    <div class="relative z-10 max-w-2xl mx-auto py-12 pb-24 sm:py-24 px-6">
+    <div class="relative z-10 max-w-3xl mx-auto py-12 pb-24 sm:py-24 px-6">
       <slot />
     </div>
   </div>

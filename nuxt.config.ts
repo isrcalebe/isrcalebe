@@ -17,6 +17,7 @@ export default defineNuxtConfig({
     "@nuxtjs/color-mode",
     "@nuxtjs/i18n",
     "nuxt-gql-pulse",
+    "@nuxtjs/mdc",
   ],
   css: ["./app/assets/css/main.css"],
   vite: {

@@ -7,7 +7,7 @@ export type GitHubRepo = {
 
 export type GitHubProfile = {
   login: string;
-  name: string | null;
+  name: string;
   bio: string | null;
   avatarUrl: string;
   followers: {
